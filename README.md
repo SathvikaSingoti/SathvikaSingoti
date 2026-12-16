@@ -3,21 +3,28 @@
 ---
 #### $ ./run --building
 
+**[SignBridge](https://github.com/SathvikaSingoti/SignBridge)** → [live](https://sathvikasingoti.github.io/SignBridge/)
+Indian Sign Language to speech: ESP32 flex-sensor glove + webcam, MediaPipe and k-NN, all in the browser. 91.3% (glove) and 88.9% (camera) on recordings the model never saw.
+
 **[melodia](https://usemelodia.vercel.app/)** → live
-Full-stack AI music streaming platform. Next.js 14, Node/Express, MongoDB, Gemini 2.5 Flash. 35+ endpoints.
+Full-stack AI music streaming platform built at Xebia. Next.js 14, Node/Express, MongoDB, Gemini 2.5 Flash. 35+ endpoints.
 
 ---
 #### $ ./run --contributions
 
-| repo | role |
+95 merged PRs across 10 repos in GSSoC 2026 · [see them all](https://github.com/search?q=author%3ASathvikaSingoti+is%3Apr+is%3Amerged+-user%3AMutantdrip&type=pullrequests)
+
+| repo | what I shipped |
 |---|---|
-| [arnio](https://github.com/SathvikaSingoti/arnio) | contributor · C++/Python data toolkit |
-| [SecuScan](https://github.com/SathvikaSingoti/SecuScan) | invited collaborator · FastAPI/React security scanner |
+| [im-anishraj/arnio](https://github.com/im-anishraj/arnio) | `read_csv(skiprows=)`, strict email validation, NaN/Infinity rejection in `read_jsonl` |
+| [utksh1/SecuScan](https://github.com/utksh1/SecuScan) | invited collaborator · global search, typed API contracts, keyboard accessibility |
+| [rishabh0510rishabh/EnvForage](https://github.com/rishabh0510rishabh/EnvForage) | UTF-8 multi-byte fix at stream chunk boundaries, CI workflow, uv support |
+| [knoxiboy/DoubtDesk](https://github.com/knoxiboy/DoubtDesk) | accessibility for icon-only actions, integration tests |
 
 ---
 #### $ ./run --stack
 
-`python` `typescript` `next.js` `node/express` `mongodb` `c++`
+`python` `c++` `typescript` `next.js` `node/express` `mongodb` `flask` `esp32/arduino`
 
 ---
 #### $ ./run --stats
